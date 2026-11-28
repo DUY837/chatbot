@@ -1,8 +1,4 @@
-# An Tâm – Ứng dụng nhắc uống thuốc & theo dõi sức khỏe cho người cao tuổi
-
-Bài tiểu luận học phần **Tương tác người – máy**: thiết kế giao diện ứng dụng quản lý lịch uống thuốc và theo dõi sức khỏe cho người cao tuổi, kèm **hệ thống hội thoại thông minh “Trợ lý An”** và các thực nghiệm đánh giá.
-
-- Sinh viên: [Họ và tên] – [MSSV] · GVHD: [Họ tên giảng viên]
+- Sinh viên: Nguyễn Khắc Duy – 4651050040 · GVHD: TS. Lê Quang Hùng
 - Bản mẫu chạy trên trình duyệt: mở `prototype/index.html` (bấm đúp)
 - Bản thiết kế giao diện: [`docs/Ban-thiet-ke-giao-dien-An-Tam.pdf`](docs/Ban-thiet-ke-giao-dien-An-Tam.pdf)
 
